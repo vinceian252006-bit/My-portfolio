@@ -121,7 +121,12 @@ body {
   box-shadow: 0 0 25px rgba(0,247,255,.22),
               0 0 55px rgba(139,47,201,.18); /* neon glow shadow */
   transition: transform .4s ease, box-shadow .4s ease;
+
+  width: 100%;          /* para responsive */
+  max-width: 430px;     /* limit para hindi lumagpas */
+  margin: auto;         /* center alignment */
 }
+
 
 .profile-card img {
   display: block;
@@ -591,4 +596,9 @@ justify-content:center;
 width:100%;
 }
 
+}
+@media (max-width:768px){
+  .profile-card {
+    max-width: 360px; /* mas maliit sa mobile */
+  }
 }
