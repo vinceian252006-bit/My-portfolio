@@ -468,3 +468,127 @@ body {
   color: #00f7ff;
   transform: translateY(-3px);
 }
+/* ===========================
+   MOBILE RESPONSIVE
+=========================== */
+
+html{
+    overflow-x:hidden;
+}
+
+body{
+    overflow-x:hidden;
+}
+
+img{
+    max-width:100%;
+    height:auto;
+}
+
+@media (max-width:768px){
+
+    section{
+        padding-left:20px;
+        padding-right:20px;
+    }
+
+    .profile-card{
+        width:100%;
+        max-width:380px;
+        margin:auto;
+    }
+
+    .profile-img{
+        width:100%;
+        height:auto;
+    }
+
+    h1{
+        font-size:2.3rem !important;
+        line-height:1.15;
+    }
+
+    p{
+        font-size:1rem;
+    }
+
+    .hero-buttons{
+        display:flex;
+        flex-direction:column;
+        gap:15px;
+        width:100%;
+    }
+
+    .hero-buttons a{
+        width:100%;
+        justify-content:center;
+    }
+
+}
+/* =========================
+   MOBILE FIXES
+=========================*/
+
+html,
+body{
+    overflow-x:hidden;
+}
+
+img{
+    max-width:100%;
+    height:auto;
+}
+
+header{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    z-index:999;
+}
+
+@media (max-width:768px){
+
+section{
+padding-left:20px !important;
+padding-right:20px !important;
+}
+
+.profile-card{
+width:100%;
+max-width:360px;
+margin:auto;
+}
+
+.terminal-card{
+margin-top:20px;
+}
+
+.hero-buttons{
+display:flex;
+flex-direction:column;
+width:100%;
+}
+
+.hero-buttons a{
+width:100%;
+justify-content:center;
+}
+
+h2{
+font-size:2.3rem !important;
+line-height:1.15;
+}
+
+p{
+font-size:16px;
+}
+
+.stack-slider{
+animation:none;
+flex-wrap:wrap;
+justify-content:center;
+width:100%;
+}
+
+}

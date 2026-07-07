@@ -48,9 +48,8 @@ tailwind.config = {
 
 <body class="bg-bg text-slate-200 font-sans antialiased">  
   
-   <header id="navbar" class="fixed top-0 inset-x-0 z-50 backdrop-blur-xl bg-black/20 transition-all">
-   <nav class="max-w-6xl mx-auto flex items-center justify-between px-6 py-4">
-    
+   <header class="fixed top-0 left-0 w-full z-50 bg-[#070918]/80 backdrop-blur-md">
+    <nav class="max-w-6xl mx-auto flex items-center justify-between px-6 py-4">
      <a href="home" class="font-mono text-lg sm:text-xl text-cyan glow-text tracking-wide animate-breathe">
        vince<span class="text-slate-500">@</span>dev<span class="text-slate-500">:~$</span>
      </a>
@@ -79,7 +78,7 @@ tailwind.config = {
 
  <section id="home" class="relative min-h-screen flex flex-col justify-center px-6 pt-32 pb-8">
     <div class="grid-glow absolute inset-0 pointer-events-none"></div>
-    <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-6 items-stretch relative z-10 w-full">
+    <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-6 items-center relative z-10 w-full">
 
         <div>
             <!-- Badge -->
@@ -95,7 +94,7 @@ tailwind.config = {
         WELCOME TO MY PROFILE
     </p>
 
-    <h2 class="text-2xl sm:text-4xl font-extrabold leading-none">
+   <h2 class="text-3xl sm:text-4xl lg:text-6xl font-extrabold leading-tight">
         <span>
             AI Is My Assistant.<br><span class="gradient-name">
             Development Is My Skill.
@@ -110,7 +109,7 @@ tailwind.config = {
                 <span class="gradient-name font-semibold">debugging, </span>and system design to every project. 
             </p>
 
-            <div class="flex flex-wrap gap-4">
+            <div class="hero-buttons flex flex-col sm:flex-row gap-4 w-full sm:w-auto">
                 <a href="#projects"
                    class="group relative px-7 py-3 rounded-lg font-semibold text-[#070a12] overflow-hidden transition-all hover:scale-105 hover:shadow-[0_0_25px_rgba(0,247,255,0.5)]"
                    style="background: linear-gradient(90deg, #00f7ff, #2fbe80);">
@@ -121,7 +120,7 @@ tailwind.config = {
                 </a>
 
                 <a href="#contact"
-                   class="group px-7 py-3 rounded-lg font-semibold text-cyan border border-cyan/40 bg-white/5 backdrop-blur-sm hover:bg-cyan/10 hover:border-cyan hover:shadow-[0_0_20px_rgba(0,247,255,0.25)] transition-all hover:scale-105">
+                   class="group px-7 py-3 rounded-lg fontx-semibold text-cyan border border-cyan/40 bg-white/5 backdrop-blur-sm hover:bg-cyan/10 hover:border-cyan hover:shadow-[0_0_20px_rgba(0,247,255,0.25)] transition-all hover:scale-105">
                    <span class="flex items-center gap-2">
                      <i class="fa-solid fa-paper-plane text-sm transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5"></i>
                       Say Hi
@@ -131,7 +130,7 @@ tailwind.config = {
         </div>
 
         <!-- Right: Tabbed file card -->
-        <div class="min-w-0">
+        <div class="min-w-0 w-full">
            <div class="terminal-card h-full flex flex-col overflow-hidden">
 
               <!-- File tabs -->
@@ -208,7 +207,7 @@ tailwind.config = {
     <!-- Content -->
     <div class="relative z-10 max-w-6xl mx-auto px-6">
 
-        <div class="grid lg:grid-cols-[1.15fr_.85fr] gap-20 items-center">
+        <div class="grid grid-cols-1 lg:grid-cols-[1.15fr_.85fr] gap-20 items-center">
 
 
             <!-- LEFT -->
@@ -268,13 +267,16 @@ tailwind.config = {
             
            <div class="reveal flex lg:justify-end justify-center">
 
-    <div class="w-full max-w-[430px]">
+            <div class="w-full max-w-[430px] mx-auto">
 
         <div class="w-full max-w-[500px]"> <!-- dati 430px -->
-  <div class="profile-card">
-    <img src="Profile.png" alt="Vince Ruiz" class="profile-img" />
-  </div>
-</div>
+            <div class="profile-card">
+           <img
+              src="Profile.png"
+              alt="Vince Ruiz"
+              class="profile-img w-full h-auto object-cover">
+            </div>
+        </div>
 
         <a href="#contact"
            class="mt-6 flex items-center justify-center gap-3
