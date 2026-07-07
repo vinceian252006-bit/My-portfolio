@@ -1,0 +1,758 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Vince Ruiz | Vibe Coder</title>
+
+<meta name="description" content="Vince Ruiz — Aspiring Vibe-Full-Stack Developer. BSIT student, Cagayan State University.">
+
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<!-- Tailwind -->
+<script src="https://cdn.tailwindcss.com"></script>
+
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        bg: "#070a12",
+        panel: "#0d1420",
+        cyan: "#00f7ff",
+        purple: "#8b2fc9",
+        green: "#2fbe80",
+        aqua: "#7ffcd4",
+      },
+      fontFamily: {
+        mono: ["JetBrains Mono", "monospace"],
+        sans: ["Montserrat", "sans-serif"],
+      },
+    },
+  },
+};
+</script>
+
+<!-- Custom CSS -->
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body class="bg-bg text-slate-200 font-sans antialiased">  
+  
+   <header id="navbar" class="fixed top-0 inset-x-0 z-50 backdrop-blur-xl bg-black/20 transition-all">
+   <nav class="max-w-6xl mx-auto flex items-center justify-between px-6 py-4">
+    
+     <a href="home" class="font-mono text-lg sm:text-xl text-cyan glow-text tracking-wide animate-breathe">
+       vince<span class="text-slate-500">@</span>dev<span class="text-slate-500">:~$</span>
+     </a>
+
+     <ul class="hidden md:flex items-center gap-8 text-sm font-medium">
+       <li><a href="#home" class="nav-link">Home</a></li>
+       <li><a href="#about" class="nav-link">About</a></li>
+       <li><a href="#skills" class="nav-link">Skills</a></li>
+       <li><a href="#projects" class="nav-link">Projects</a></li>
+       <li><a href="#contact" class="nav-link">Contact</a></li>
+     </ul>
+
+      <button id="menuBtn" class="md:hidden text-2xl text-cyan">
+      <i class="fa-solid fa-bars"></i>
+      </button>
+   </nav>
+
+   <ul id="mobileMenu" class="md:hidden hidden flex-col gap-1 px-6 pb-4 text-sm font-medium">
+      <li><a href="#home" class="nav-link block py-2">Home</a></li>
+      <li><a href="#about" class="nav-link block py-2">About</a></li>
+      <li><a href="#skills" class="nav-link block py-2">Skills</a></li>
+      <li><a href="#projects" class="nav-link block py-2">Projects</a></li>
+      <li><a href="#contact" class="nav-link block py-2">Contact</a></li>
+    </ul>
+ </header>
+
+ <section id="home" class="relative min-h-screen flex flex-col justify-center px-6 pt-32 pb-8">
+    <div class="grid-glow absolute inset-0 pointer-events-none"></div>
+    <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-6 items-stretch relative z-10 w-full">
+
+        <div>
+            <!-- Badge -->
+            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-green/30 bg-green/10 text-xs font-mono text-green mb-6 w-fit">
+                <span class="w-2 h-2 rounded-full bg-green animate-pulse"></span>
+                VINCE RUIZ • BSIT STUDENT
+            </div>
+
+            <!-- Big Heading -->
+           <div class="space-y-3">
+
+    <p class="text-sm uppercase tracking-[0.35em] text-slate-400 font-medium">
+        WELCOME TO MY PROFILE
+    </p>
+
+    <h2 class="text-2xl sm:text-4xl font-extrabold leading-none">
+        <span>
+            AI Is My Assistant.<br><span class="gradient-name">
+            Development Is My Skill.
+            </span>
+        </span>
+    </h2>
+    <br>
+
+</div>
+            <p class="text-slate-400 text-lg leading-relaxed mb-8 max-w-lg">
+                I <span class="gradient-name font-semibold">use modern AI tools to boost productivity</span> while applying programming fundamentals,
+                <span class="gradient-name font-semibold">debugging, </span>and system design to every project. 
+            </p>
+
+            <div class="flex flex-wrap gap-4">
+                <a href="#projects"
+                   class="group relative px-7 py-3 rounded-lg font-semibold text-[#070a12] overflow-hidden transition-all hover:scale-105 hover:shadow-[0_0_25px_rgba(0,247,255,0.5)]"
+                   style="background: linear-gradient(90deg, #00f7ff, #2fbe80);">
+                   <span class="relative z-10 flex items-center gap-2">
+                      Projects
+                      <i class="fa-solid fa-arrow-right text-sm transition-transform group-hover:translate-x-1"></i>
+                   </span>
+                </a>
+
+                <a href="#contact"
+                   class="group px-7 py-3 rounded-lg font-semibold text-cyan border border-cyan/40 bg-white/5 backdrop-blur-sm hover:bg-cyan/10 hover:border-cyan hover:shadow-[0_0_20px_rgba(0,247,255,0.25)] transition-all hover:scale-105">
+                   <span class="flex items-center gap-2">
+                     <i class="fa-solid fa-paper-plane text-sm transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5"></i>
+                      Say Hi
+                   </span>
+                </a>
+            </div>
+        </div>
+
+        <!-- Right: Tabbed file card -->
+        <div class="min-w-0">
+           <div class="terminal-card h-full flex flex-col overflow-hidden">
+
+              <!-- File tabs -->
+              <div class="flex items-center gap-1 px-3 pt-3 border-b border-white/10 overflow-x-auto">
+                  <button class="file-tab active" data-tab="profile">
+                      <i class="fa-solid fa-code text-xs"></i> profile.js
+                  </button>
+                  <button class="file-tab" data-tab="stack">
+                      <i class="fa-solid fa-terminal text-xs"></i> stack.txt
+                  </button>
+              </div>
+
+              <!-- Tab content -->
+              <div class="relative flex-1 overflow-hidden">
+
+                  <div class="tab-panel active" data-panel="profile">
+                      <pre class="font-mono text-xs sm:text-sm leading-relaxed p-6"><code
+                          ><span class="code-line"><span class="tok-key">const</span> <span class="tok-var">developer</span> = {</span>
+<span class="code-line">  <span class="tok-prop">name</span>: <span class="tok-str">'Vince Ruiz'</span>,</span>
+<span class="code-line">  <span class="tok-prop">school</span>: <span style="color:#E34F26">'Cagayan State University'</span>,</span>
+<span class="code-line">  <span class="tok-prop">program</span>: <span class="tok-str">'BSIT - 3rd Year'</span>,</span>
+<span class="code-line">  <span class="tok-prop">focus</span>: <span class="tok-str">'Practical, working systems'</span>,</span>
+<span class="code-line">};</span></code></pre>
+                  </div>
+
+                  <div class="tab-panel" data-panel="stack">
+                      <div class="p-6 flex flex-col gap-3 font-mono text-xs sm:text-sm">
+                          <div class="code-line flex items-center gap-2"><i class="fa-brands fa-html5" style="color:#E34F26"></i> HTML5</div>
+                          <div class="code-line flex items-center gap-2"><i class="fa-brands fa-css3-alt" style="color:#1572B6"></i> CSS3</div>
+                          <div class="code-line flex items-center gap-2"><i class="fa-brands fa-js" style="color:#F7DF1E"></i> JavaScript</div>
+                          <div class="code-line flex items-center gap-2"><i class="fa-solid fa-wind" style="color:#38BDF8"></i> Tailwind CSS</div>
+                        
+                      </div>
+                    </div>
+              </div>
+           </div>
+        </div>
+
+        <!-- STACK MARQUEE + STATS -->
+        <div class="md:col-span-2 mt-16">
+            <div class="overflow-hidden border-t border-b border-white/10 py-6 marquee-fade">
+                <div class="stack-slider flex items-center gap-6">
+                    <span class="stack-item"><i class="fa-brands fa-html5" style="color:#E34F26"></i> HTML |</span>
+                    <span class="stack-item"><i class="fa-brands fa-css3-alt" style="color:#1572B6"></i> CSS |</span>
+                    <span class="stack-item"><i class="fa-brands fa-js" style="color:#F7DF1E"></i> JavaScript |</span>
+                    <span class="stack-item"><i class="fa-solid fa-wind" style="color:#38BDF8"></i> Tailwind CSS |</span>
+                    <span class="stack-item"><i class="fa-brands fa-bootstrap" style="color:#7952B3"></i> Bootstrap |</span>
+                    <span class="stack-item"><i class="fa-regular fa-window-restore" style="color:#5C2D91"></i> VB.NET |</span>
+                    <span class="stack-item"><i class="fa-solid fa-database" style="color:#00758F"></i> MySQL |</span>
+                    <span class="stack-item"><i class="fa-solid fa-chart-simple" style="color:#00f7ff"></i> Guna UI2 |</span>
+                    <span class="stack-item"><i class="fa-solid fa-robot" style="color:#10A37F"></i> ChatGPT |</span>
+                    <span class="stack-item"><i class="fa-solid fa-brain" style="color:#D97757"></i> Claude AI |</span>
+
+                    <span class="stack-item"><i class="fa-brands fa-html5" style="color:#E34F26"></i> HTML |</span>
+                    <span class="stack-item"><i class="fa-brands fa-css3-alt" style="color:#1572B6"></i> CSS |</span>
+                    <span class="stack-item"><i class="fa-brands fa-js" style="color:#F7DF1E"></i> JavaScript |</span>
+                    <span class="stack-item"><i class="fa-solid fa-wind" style="color:#38BDF8"></i> Tailwind CSS |</span>
+                    <span class="stack-item"><i class="fa-brands fa-bootstrap" style="color:#7952B3"></i> Bootstrap |</span>
+                    <span class="stack-item"><i class="fa-regular fa-window-restore" style="color:#5C2D91"></i> VB.NET |</span>
+                    <span class="stack-item"><i class="fa-solid fa-database" style="color:#00758F"></i> MySQL |</span>
+                    <span class="stack-item"><i class="fa-solid fa-chart-simple" style="color:#00f7ff"></i> Guna UI2 |</span>
+                    <span class="stack-item"><i class="fa-solid fa-robot" style="color:#10A37F"></i> ChatGPT |</span>
+                    <span class="stack-item"><i class="fa-solid fa-brain" style="color:#D97757"></i> Claude AI |</span>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- ===== ABOUT ===== -->
+ <section id="about" class="relative py-28">
+
+    <!-- Content -->
+    <div class="relative z-10 max-w-6xl mx-auto px-6">
+
+        <div class="grid lg:grid-cols-[1.15fr_.85fr] gap-20 items-center">
+
+
+            <!-- LEFT -->
+            <div class="space-y-8">
+
+                <div class="reveal">
+                    <h3 class="text-2xl mb-4 sm:text-2xl font-bold text-white leading-snug mb-4">
+                        <span class="text-green font-mono">&gt;</span>
+                        I build practical software with a focus on
+                        <span class="gradient-name">structure, clarity, and real use.</span>
+                    </h3>
+
+                    <p class="text-slate-400 leading-relaxed">
+                        My approach is simple: understand the problem, plan the database,
+                        then build it screen by screen. I call it
+                        <span class="text-cyan font-medium">
+                            "learning by breaking things"
+                        </span>
+                        — a mix of following tutorials, debugging errors at 2am, and asking classmates what went wrong.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-2 gap-4 reveal">
+
+                    <div class="info-card">
+                        <i class="fa-solid fa-diagram-project text-cyan text-lg"></i>
+                        <p class="text-[10px] tracking-widest text-slate-500 font-mono mt-3">STRUCTURE</p>
+                        <p class="text-white font-bold mt-1">Organized</p>
+                        <p class="text-slate-500 text-xs mt-1">Clean Code</p>
+                    </div>
+
+                    <div class="info-card">
+                        <i class="fa-solid fa-bolt text-green text-lg"></i>
+                        <p class="text-[10px] tracking-widest text-slate-500 font-mono mt-3">PACE</p>
+                        <p class="text-white font-bold mt-1">Fast</p>
+                        <p class="text-slate-500 text-xs mt-1">Always Building</p>
+                    </div>
+
+                    <div class="info-card">
+                        <i class="fa-solid fa-users text-purple text-lg"></i>
+                        <p class="text-[10px] tracking-widest text-slate-500 font-mono mt-3">TEAMWORK</p>
+                        <p class="text-white font-bold mt-1">Collaborative</p>
+                        <p class="text-slate-500 text-xs mt-1">Group Projects</p>
+                    </div>
+
+                    <div class="info-card">
+                        <i class="fa-solid fa-bullseye text-cyan text-lg"></i>
+                        <p class="text-[10px] tracking-widest text-slate-500 font-mono mt-3">FOCUS</p>
+                        <p class="text-white font-bold mt-1">Practical</p>
+                        <p class="text-slate-500 text-xs mt-1">Solves Real Needs</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+            
+           <div class="reveal flex lg:justify-end justify-center">
+
+    <div class="w-full max-w-[430px]">
+
+        <div class="w-full max-w-[500px]"> <!-- dati 430px -->
+  <div class="profile-card">
+    <img src="Profile.png" alt="Vince Ruiz" class="profile-img" />
+  </div>
+</div>
+
+        <a href="#contact"
+           class="mt-6 flex items-center justify-center gap-3
+                  w-full py-4 rounded-2xl
+                  bg-gradient-to-r from-green to-cyan
+                  text-[#071018] font-semibold
+                  transition duration-300
+                  hover:-translate-y-1 hover:shadow-[0_15px_40px_rgba(0,247,255,.35)]">
+
+            Get In Touch
+
+            <i class="fa-solid fa-arrow-right"></i>
+
+        </a>
+
+    </div>
+
+</div>
+   </section>
+
+   <!-- ===== SKILLS ===== -->
+  <section id="skills" class="relative py-28">
+
+    <div class="max-w-7xl mx-auto px-6">
+
+        <!-- Heading -->
+        <div class="text-center mb-16">
+            <h2 class="text-4xl md:text-5xl font-bold text-white mt-3">
+                Skills &amp; <span class="gradient-name">Technologies</span>
+            </h2>
+            <p class="text-slate-400 mt-4 max-w-2xl mx-auto">
+                Technologies, frameworks and tools that I use to build modern applications.
+            </p>
+        </div>
+
+        <!-- TOP ROW: 3 panels side by side -->
+        <div class="grid md:grid-cols-3 gap-6">
+
+            <!-- ================= FRONTEND ================= -->
+            <div class="skill-panel">
+
+                <div class="flex items-center gap-4 mb-8">
+                    <div class="skill-icon-box" style="--accent:#00f7ff">
+                        <i class="fa-solid fa-code" style="color:#00f7ff"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold text-white">Frontend</h3>
+                        <p class="text-slate-400 text-xs">Client-side Development</p>
+                    </div>
+                </div>
+
+                <div class="skill-row" data-percent="80">
+                    <div class="flex justify-between mb-2">
+                        <span class="flex items-center gap-2 text-white text-sm">
+                            <i class="fa-brands fa-html5" style="color:#E34F26"></i> HTML5
+                        </span>
+                        <span class="skill-percent text-cyan font-semibold text-sm">0%</span>
+                    </div>
+                    <div class="skill-track">
+                        <div class="skill-fill" style="--fill-color:#E34F26"></div>
+                    </div>
+                </div>
+
+                <div class="skill-row" data-percent="68">
+                    <div class="flex justify-between mb-2">
+                        <span class="flex items-center gap-2 text-white text-sm">
+                            <i class="fa-brands fa-css3-alt" style="color:#1572B6"></i> CSS3
+                        </span>
+                        <span class="skill-percent text-cyan font-semibold text-sm">0%</span>
+                    </div>
+                    <div class="skill-track">
+                        <div class="skill-fill" style="--fill-color:#1572B6"></div>
+                    </div>
+                </div>
+
+                <div class="skill-row" data-percent="5">
+                    <div class="flex justify-between mb-2">
+                        <span class="flex items-center gap-2 text-white text-sm">
+                            <i class="fa-brands fa-js" style="color:#F7DF1E"></i> JavaScript
+                        </span>
+                        <span class="skill-percent text-slate-500 font-semibold text-xs">Learning</span>
+                    </div>
+                    <div class="skill-track">
+                        <div class="skill-fill" style="--fill-color:#F7DF1E"></div>
+                    </div>
+                </div>
+
+                <div class="skill-row" data-percent="15">
+                    <div class="flex justify-between mb-2">
+                        <span class="flex items-center gap-2 text-white text-sm">
+                            <i class="fa-solid fa-wind" style="color:#38BDF8"></i> Tailwind CSS
+                        </span>
+                        <span class="skill-percent text-slate-500 font-semibold text-xs">Learning</span>
+                    </div>
+                    <div class="skill-track">
+                        <div class="skill-fill" style="--fill-color:#38BDF8"></div>
+                    </div>
+                </div>
+
+                <div class="skill-row mb-0" data-percent="20">
+                    <div class="flex justify-between mb-2">
+                        <span class="flex items-center gap-2 text-white text-sm">
+                            <i class="fa-brands fa-bootstrap" style="color:#7952B3"></i> Bootstrap
+                        </span>
+                        <span class="skill-percent text-slate-500 font-semibold text-xs">Learning</span>
+                    </div>
+                    <div class="skill-track">
+                        <div class="skill-fill" style="--fill-color:#7952B3"></div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- ================= BACKEND ================= -->
+            <div class="skill-panel">
+
+                <div class="flex items-center gap-4 mb-8">
+                    <div class="skill-icon-box" style="--accent:#8b2fc9">
+                        <i class="fa-solid fa-server" style="color:#8b2fc9"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold text-white">Backend</h3>
+                        <p class="text-slate-400 text-xs">Server-side Development</p>
+                    </div>
+                </div>
+
+                <div class="skill-row" data-percent="88">
+                    <div class="flex justify-between mb-2">
+                        <span class="flex items-center gap-2 text-white text-sm">
+                            <i class="fa-regular fa-window-restore" style="color:#5C2D91"></i> VB.NET
+                        </span>
+                        <span class="skill-percent text-cyan font-semibold text-sm">0%</span>
+                    </div>
+                    <div class="skill-track">
+                        <div class="skill-fill" style="--fill-color:#8b2fc9"></div>
+                    </div>
+                </div>
+
+                <div class="skill-row mb-0" data-percent="2">
+                    <div class="flex justify-between mb-2">
+                        <span class="flex items-center gap-2 text-white text-sm">
+                            <i class="fa-brands fa-php" style="color:#777BB4"></i> PHP
+                        </span>
+                        <span class="skill-percent text-slate-500 font-semibold text-xs">Planning</span>
+                    </div>
+                    <div class="skill-track">
+                        <div class="skill-fill" style="--fill-color:#777BB4"></div>
+                    </div>
+                </div>
+
+                <div class="mt-8 rounded-2xl border border-cyan/20 bg-cyan/5 p-4">
+                    <div class="flex items-center gap-2 mb-2">
+                        <i class="fa-solid fa-lightbulb text-green text-sm"></i>
+                        <h4 class="text-white font-semibold text-sm">Current Goal</h4>
+                    </div>
+                    <p class="text-slate-400 text-xs leading-relaxed">
+                        Improving <span class="text-cyan">VB.NET</span>, planning to learn
+                        <span class="text-purple">PHP</span> next.
+                    </p>
+                </div>
+
+            </div>
+
+            <!-- ================= DATABASE ================= -->
+            <div class="skill-panel">
+
+                <div class="flex items-center gap-4 mb-8">
+                    <div class="skill-icon-box" style="--accent:#2fbe80">
+                        <i class="fa-solid fa-database" style="color:#2fbe80"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold text-white">Database</h3>
+                        <p class="text-slate-400 text-xs">Data Management &amp; SQL</p>
+                    </div>
+                </div>
+
+                <div class="skill-row" data-percent="82">
+                    <div class="flex justify-between mb-2">
+                        <span class="flex items-center gap-2 text-white text-sm">
+                            <i class="fa-solid fa-database" style="color:#00758F"></i> MySQL
+                        </span>
+                        <span class="skill-percent text-cyan font-semibold text-sm">0%</span>
+                    </div>
+                    <div class="skill-track">
+                        <div class="skill-fill" style="--fill-color:#2fbe80"></div>
+                    </div>
+                </div>
+
+                <div class="skill-row" data-percent="68">
+                    <div class="flex justify-between mb-2">
+                        <span class="flex items-center gap-2 text-white text-sm">
+                            <i class="fa-solid fa-sitemap" style="color:#2fbe80"></i> DB Design
+                        </span>
+                        <span class="skill-percent text-cyan font-semibold text-sm">0%</span>
+                    </div>
+                    <div class="skill-track">
+                        <div class="skill-fill" style="--fill-color:#2fbe80"></div>
+                    </div>
+                </div>
+
+                <div class="skill-row" data-percent="94">
+                    <div class="flex justify-between mb-2">
+                        <span class="flex items-center gap-2 text-white text-sm">
+                            <i class="fa-solid fa-arrows-rotate" style="color:#00f7ff"></i> CRUD
+                        </span>
+                        <span class="skill-percent text-cyan font-semibold text-sm">0%</span>
+                    </div>
+                    <div class="skill-track">
+                        <div class="skill-fill" style="--fill-color:#00f7ff"></div>
+                    </div>
+                </div>
+
+                <div class="skill-row mb-0" data-percent="79">
+                    <div class="flex justify-between mb-2">
+                        <span class="flex items-center gap-2 text-white text-sm">
+                            <i class="fa-solid fa-code" style="color:#00f7ff"></i> SQL Query
+                        </span>
+                        <span class="skill-percent text-cyan font-semibold text-sm">0%</span>
+                    </div>
+                    <div class="skill-track">
+                        <div class="skill-fill" style="--fill-color:#00f7ff"></div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- BOTTOM ROW: AI Tools, full width -->
+        <div class="skill-panel mt-6">
+
+            <div class="flex items-center gap-4 mb-8">
+                <div class="skill-icon-box" style="--accent:#00f7ff">
+                    <i class="fa-solid fa-robot" style="color:#00f7ff"></i>
+                </div>
+                <div>
+                    <h3 class="text-2xl font-bold text-white">AI-Assisted Workflow</h3>
+                    <p class="text-slate-400 text-sm">Tools that speed up my learning &amp; debugging</p>
+                </div>
+            </div>
+
+            <p class="text-slate-400 text-sm leading-relaxed mb-6">
+                I use these alongside real coding practice — for explaining errors, exploring
+                approaches, and speeding up repetitive parts of development.
+            </p>
+
+            <div class="flex flex-wrap gap-3">
+                <span class="ai-tag">
+                    <i class="fa-solid fa-robot" style="color:#10A37F"></i> ChatGPT
+                </span>
+                <span class="ai-tag">
+                    <i class="fa-solid fa-brain" style="color:#D97757"></i> Claude AI
+                </span>
+                <span class="ai-tag">
+                    <i class="fa-brands fa-github" style="color:#ffffff"></i> GitHub Copilot
+                </span>
+            </div>
+
+        </div>
+
+    </div>
+  </section>
+
+ <!-- ===== PROJECTS ===== -->
+<section id="projects" class="px-6 py-24">
+  <div class="max-w-6xl mx-auto">
+
+    <!-- Heading + Subheading naka-align sa kanan -->
+    <div class="text-right">
+      <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">
+        <span class="gradient-name">Things I've Built</span>
+      </h2>
+      <p class="text-slate-400 mb-12 max-w-2xl ml-auto">
+        School Projects · S.Y. 2025–2026
+      </p>
+    </div>
+
+    <!-- Project Row -->
+    <div class="projects-row flex flex-col md:flex-row gap-8 items-stretch">
+
+      <!-- Project 1 -->
+      <div class="project-card reveal" data-index="0">
+        <div class="carousel h-40 rounded-lg mb-5 relative overflow-hidden">
+          <img src="brgy1.png" alt="Barangay Management System - Login" class="active">
+          <img src="brgy2.png" alt="Barangay Management System - Sign in">
+          <img src="brgy3.png" alt="Barangay Management System - Admin Dashboard">
+          <button class="carousel-prev"><i class="fa-solid fa-chevron-left"></i></button>
+          <button class="carousel-next"><i class="fa-solid fa-chevron-right"></i></button>
+          <div class="carousel-dots"></div>
+        </div>
+        <h3 class="text-lg font-bold text-white mb-2">Barangay Management System</h3>
+        <p class="text-sm text-slate-400 mb-4 leading-relaxed">
+          Desktop app for barangay records — residents/officials data grids, chart-based
+          reports, and account management, built with Guna UI2 and MySQL.
+        </p>
+        <div class="flex flex-wrap gap-2 mb-5">
+          <span class="tag">VB.NET</span><span class="tag">MySQL</span><span class="tag">Guna UI2</span>
+        </div>
+      </div>
+
+      <!-- Project 2 -->
+      <div class="project-card reveal" data-index="1">
+        <div class="carousel h-40 rounded-lg mb-5 relative overflow-hidden">
+          <img src="web1.png" alt="Piat Tourism Website - Home" class="active">
+          <img src="web2.png" alt="Piat Tourism Website - About">
+          <img src="web3.png" alt="Piat Tourism Website - Contact">
+          <button class="carousel-prev"><i class="fa-solid fa-chevron-left"></i></button>
+          <button class="carousel-next"><i class="fa-solid fa-chevron-right"></i></button>
+          <div class="carousel-dots"></div>
+        </div>
+        <h3 class="text-lg font-bold text-white mb-2">Piat Tourism Website</h3>
+        <p class="text-sm text-slate-400 mb-4 leading-relaxed">
+          A multi-page, responsive tourism site for Piat, Cagayan, built as a group requirement
+          using pure HTML5 and CSS3.
+        </p>
+        <div class="flex flex-wrap gap-2 mb-5">
+          <span class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">Responsive</span>
+        </div>
+      </div>
+
+      <!-- Project 3 -->
+      <div class="project-card reveal" data-index="2">
+        <div class="carousel h-40 rounded-lg mb-5 relative overflow-hidden">
+          <img src="irrig2.jpg" alt="Smart Irrigation System - Hardware" class="active">
+          <img src="irrig1.jpg" alt="Smart Irrigation System - Prototype">
+          <img src="irrig3.jpg" alt="Smart Irrigation System - Blynk App">
+          <button class="carousel-prev"><i class="fa-solid fa-chevron-left"></i></button>
+          <button class="carousel-next"><i class="fa-solid fa-chevron-right"></i></button>
+          <div class="carousel-dots"></div>
+        </div>
+        <h3 class="text-lg font-bold text-white mb-2">Smart Irrigation System</h3>
+        <p class="text-sm text-slate-400 mb-4 leading-relaxed">
+          ESP32 + Blynk-based irrigation system with app control, rain detection, and
+          per-crop soil moisture thresholds for palay, corn, vegetables, and fruits.
+        </p>
+        <div class="flex flex-wrap gap-2 mb-5">
+          <span class="tag">ESP32</span><span class="tag">Arduino</span><span class="tag">Blynk</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section id="contact" class="px-6 py-24">
+  <div class="max-w-6xl mx-auto">
+    <h2 class="text-3xl sm:text-4xl font-bold text-white mb-4"><span class="gradient-name">Let's Connect</span></h2>
+    <p class="text-slate-400 max-w-xl mb-14">
+      Open for group projects, freelance work, or just to talk about code. Reach me through any
+      of these, or send a message directly below.
+    </p>
+
+    <div class="grid lg:grid-cols-[1fr_1.1fr] gap-10">
+
+      <!-- LEFT: Social cards + direct info -->
+      <div class="space-y-6">
+
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+          <a href="https://github.com/vinceian252006-bit" target="_blank" class="social-card">
+            <i class="fa-brands fa-github text-3xl mb-3"></i>
+            <span>GitHub</span>
+          </a>
+          <a href="https://www.facebook.com/vince.ruiz.467387" target="_blank" class="social-card">
+            <i class="fa-brands fa-facebook text-3xl mb-3" style="color:#1877F2"></i>
+            <span>Facebook</span>
+          </a>
+          <a href="https://t.me/vvv01010110" target="_blank" class="social-card">
+            <i class="fa-brands fa-telegram text-3xl mb-3" style="color:#26A5E4"></i>
+            <span>Telegram</span>
+          </a>
+        </div>
+
+        <div class="info-card flex items-center gap-4">
+          <i class="fa-solid fa-phone text-cyan text-lg"></i>
+          <div>
+            <p class="text-[10px] tracking-widest text-slate-500 font-mono">PHONE #</p>
+            <p class="text-white font-semibold">0977-239-5720</p>
+          </div>
+        </div>
+
+        <div class="info-card flex items-center gap-4">
+          <i class="fa-solid fa-envelope text-cyan text-lg"></i>
+          <div>
+            <p class="text-[10px] tracking-widest text-slate-500 font-mono">EMAIL</p>
+            <p class="text-white font-semibold break-all">contactvinceianruiz@gmail.com</p>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- RIGHT: Message form -->
+      <div class="info-card">
+        <h3 class="text-white font-bold text-lg mb-1">Send a Message</h3>
+        <p class="text-slate-500 text-sm mb-6">This opens your email app, addressed straight to me.</p>
+
+        <form id="contactForm" class="space-y-4">
+          <div>
+            <label class="text-xs font-mono text-slate-500 mb-1 block">Your Name</label>
+            <input type="text" id="cf-name" name="name" required
+              class="w-full px-4 py-3 rounded-lg bg-white/5 border border-white/10 text-white text-sm
+                     focus:outline-none focus:border-cyan/50 transition-colors"
+              placeholder="Rodrigo Marcos">
+          </div>
+
+          <div>
+            <label class="text-xs font-mono text-slate-500 mb-1 block">Your Email</label>
+           <input type="email" id="cf-email" name="email" required
+              class="w-full px-4 py-3 rounded-lg bg-white/5 border border-white/10 text-white text-sm
+                     focus:outline-none focus:border-cyan/50 transition-colors"
+              placeholder="you@example.com">
+          </div>
+
+          <div>
+            <label class="text-xs font-mono text-slate-500 mb-1 block">Message</label>
+            <textarea id="cf-message" name="message" required rows="4"
+              class="w-full px-4 py-3 rounded-lg bg-white/5 border border-white/10 text-white text-sm
+                     focus:outline-none focus:border-cyan/50 transition-colors resize-none"
+              placeholder="Let's talk about..."></textarea>
+          </div>
+
+          <button id="sendBtn" type="submit"
+            class="w-full inline-flex items-center justify-center gap-2 px-5 py-3 rounded-lg font-semibold text-[#070a12] transition-all hover:scale-[1.02]"
+            style="background: linear-gradient(90deg, #00f7ff, #2fbe80);">
+            <span id="btnText">Send Message</span>
+            <i class="fa-solid fa-paper-plane text-sm"></i>
+          </button>
+        </form>
+      </div>        
+    </div>
+  </div>
+</section>
+<!-- ===== FOOTER ===== -->
+<footer class="px-6 py-16 border-t border-white/5">
+  <div class="max-w-6xl mx-auto">
+
+    <!-- Stats -->
+    <div class="grid grid-cols-3 divide-x divide-white/10 py-8 text-center mb-10">
+      <div class="px-2">
+        <h2 class="gradient-name text-2xl sm:text-4xl font-bold">3+</h2>
+        <p class="text-slate-400 mt-2 text-xs sm:text-sm">Projects</p>
+      </div>
+      <div class="px-2">
+        <h2 class="gradient-name text-2xl sm:text-4xl font-bold">8+</h2>
+        <p class="text-slate-400 mt-2 text-xs sm:text-sm">Tech Stack</p>
+      </div>
+      <div class="px-2">
+        <h2 class="gradient-name text-2xl sm:text-4xl font-bold">2025</h2>
+        <p class="text-slate-400 mt-2 text-xs sm:text-sm">Started Coding</p>
+      </div>
+    </div>
+
+    <!-- Bottom row -->
+    <div class="flex flex-col sm:flex-row items-center justify-between gap-4 pt-8 border-t border-white/5">
+      <p class="font-mono text-sm text-cyan glow-text">
+        vince<span class="text-slate-500">@</span>dev<span class="text-slate-500">:~$</span>
+      </p>
+
+      <div class="flex items-center gap-5">
+        <a href="https://github.com/vinceian252006-bit" target="_blank" class="footer-icon">
+          <i class="fa-brands fa-github"></i>
+        </a>
+        <a href="https://www.facebook.com/vince.ruiz.467387" target="_blank" class="footer-icon">
+          <i class="fa-brands fa-facebook" style="color:#1877F2"></i>
+        </a>
+        <a href="https://t.me/vvv01010110" target="_blank" class="footer-icon">
+          <i class="fa-brands fa-telegram" style="color:#26A5E4"></i>
+        </a>
+      </div>
+
+      <p class="font-mono text-xs text-slate-500">
+        <span id="year"></span> © Vince Ruiz
+      </p>
+    </div>
+
+  </div>
+</footer>
+</body>
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+<script src="script.js"></script>
+</html>
